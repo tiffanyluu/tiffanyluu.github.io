@@ -7,11 +7,11 @@ import ProjectsSection from "./components/ProjectsSection"
 
 const App = () => {
   return (
-    <div id="main" className="flex flex-col min-h-screen">
+    <div id="main" className="flex flex-col min-h-screen overflow-x-clip">
       <NavBar />
       <Hero />
-      <ProjectsSection />
       <About />
+      <ProjectsSection />
       <Contact />
       <Footer />
     </div>

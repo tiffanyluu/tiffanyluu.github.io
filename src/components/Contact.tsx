@@ -14,12 +14,10 @@ const Contact = () => {
   return (
     <section
       id="contact"
-      className="relative min-h-screen flex flex-col justify-center items-center px-4 sm:px-6 md:px-8 overflow-hidden"
-      style={{
-        background:
-          "radial-gradient(circle at top left, #e2e8f0 0%, #ffffff 30%)",
-      }}
+      className="relative flex flex-col justify-center items-center px-4 sm:px-6 md:px-8 pt-24 md:pt-32 pb-24 md:pb-32 scroll-mt-12"
     >
+      <div className="absolute top-0 -left-32 w-96 h-96 bg-green-400 rounded-full mix-blend-multiply filter blur-3xl opacity-15 md:opacity-25 pointer-events-none" />
+      <div className="absolute bottom-0 -right-32 w-96 h-96 bg-green-300 rounded-full mix-blend-multiply filter blur-3xl opacity-15 md:opacity-25 pointer-events-none" />
       <motion.h2
         initial={{ opacity: 0, y: -50 }}
         whileInView={{ opacity: 1, y: 0 }}

@@ -19,13 +19,13 @@ const About = () => {
   return (
     <section
       id="about"
-      className="relative mt-12 md:mt-16 min-h-screen flex flex-col justify-start items-center px-4 sm:px-6 md:px-8 pt-24 md:pt-32 pb-16 md:pb-20 overflow-hidden"
+      className="relative mt-12 md:mt-16 flex flex-col justify-start items-center px-4 sm:px-6 md:px-8 pt-24 md:pt-32 pb-16 md:pb-20"
     >
       <div
-        className={`absolute -top-32 -left-32 w-96 h-96 bg-purple-300 rounded-full mix-blend-multiply filter blur-3xl ${isMobile ? 'opacity-10' : 'opacity-20'}`}
+        className={`absolute -top-32 -left-32 w-96 h-96 bg-green-400 rounded-full mix-blend-multiply filter blur-3xl ${isMobile ? 'opacity-15' : 'opacity-25'}`}
       />
       <div
-        className={`absolute -bottom-32 -right-32 w-96 h-96 bg-blue-300 rounded-full mix-blend-multiply filter blur-3xl ${isMobile ? 'opacity-10' : 'opacity-20'}`}
+        className={`absolute -bottom-32 -right-32 w-96 h-96 bg-green-300 rounded-full mix-blend-multiply filter blur-3xl ${isMobile ? 'opacity-15' : 'opacity-25'}`}
       />
 
       <motion.h2
@@ -86,7 +86,7 @@ const About = () => {
           <motion.div
             whileHover={{
               scale: 1.05,
-              boxShadow: "0 0 40px 10px rgba(0, 219, 219, 0.9)"
+              boxShadow: "0 0 40px 10px rgba(34, 197, 94, 0.7)"
             }}
             transition={{ type: "spring", stiffness: 300, damping: 20 }}
             className="rounded-full"

@@ -110,7 +110,7 @@ const ProjectsSection = () => {
   const cardVariants = { hidden: { opacity: 0, y: 50 }, visible: { opacity: 1, y: 0 } };
 
   return (
-    <section id="projects" className="min-h-screen scroll-mt-24 flex flex-col items-center text-center mt-24 md:mt-32 px-4 sm:px-8 md:px-16">
+    <section id="projects" className="scroll-mt-24 flex flex-col items-center text-center mt-8 md:mt-12 px-4 sm:px-8 md:px-16">
       {/* Title */}
       <motion.h2
         className="font-bold text-4xl mb-16"

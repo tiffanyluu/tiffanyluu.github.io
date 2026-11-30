@@ -26,19 +26,19 @@ const Hero = () => {
       : { hidden: { opacity: 0, y: 50 }, visible: { opacity: 1, y: 0 } };
 
   return (
-    <section className="relative min-h-screen flex flex-col justify-center items-center text-center px-4 sm:px-6 md:px-8 overflow-hidden bg-white">
+    <section className="relative min-h-screen flex flex-col justify-center items-center text-center px-4 sm:px-6 md:px-8 bg-white">
       <div
-        className={`absolute -top-32 -left-32 w-96 h-96 bg-purple-500 rounded-full mix-blend-multiply filter blur-3xl ${isMobile ? "opacity-10" : "opacity-20"}`}
+        className={`absolute -top-32 -left-32 w-96 h-96 bg-green-500 rounded-full mix-blend-multiply filter blur-3xl ${isMobile ? "opacity-15" : "opacity-25"}`}
       />
       <div
-        className={`absolute -bottom-32 -right-32 w-96 h-96 bg-blue-500 rounded-full mix-blend-multiply filter blur-3xl ${isMobile ? "opacity-10" : "opacity-20"}`}
+        className={`absolute -bottom-32 -right-32 w-96 h-96 bg-green-400 rounded-full mix-blend-multiply filter blur-3xl ${isMobile ? "opacity-15" : "opacity-25"}`}
       />
       <div
-        className={`absolute -top-16 -right-48 w-72 h-72 bg-cyan-500 rounded-full mix-blend-multiply filter blur-2xl ${isMobile ? "opacity-15" : "opacity-25"}`}
+        className={`absolute -top-16 -right-48 w-72 h-72 bg-green-600 rounded-full mix-blend-multiply filter blur-2xl ${isMobile ? "opacity-20" : "opacity-30"}`}
       />
 
       <motion.h1
-        className="font-bold text-4xl sm:text-5xl md:text-6xl mb-10 md:mb-16 bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent"
+        className="font-bold text-4xl sm:text-5xl md:text-6xl mb-10 md:mb-16 bg-gradient-to-r from-green-800 to-green-600 bg-clip-text text-transparent"
         variants={fadeUp}
         initial="hidden"
         whileInView="visible"
@@ -69,7 +69,7 @@ const Hero = () => {
         viewport={{ once: true }}
         transition={{ duration: isMobile ? 0 : 0.8, delay: isMobile ? 0 : 0.4 }}
       >
-        {/* <Button asChild className={`text-base sm:text-lg px-5 py-4 sm:px-6 sm:py-6 bg-blue-600 hover:bg-blue-700 w-full sm:w-auto`}>
+        {/* <Button asChild className={`text-base sm:text-lg px-5 py-4 sm:px-6 sm:py-6 bg-blue-600 hover:bg-blue-800 w-full sm:w-auto`}>
           <a href="/resume.pdf" target="_blank">
             <HiDownload size={20} /> Resume
           </a>
@@ -77,7 +77,7 @@ const Hero = () => {
         <Button
           asChild
           variant="outline"
-          className={`text-base sm:text-lg px-5 py-4 sm:px-6 sm:py-6 text-white bg-blue-600 hover:bg-blue-700 w-full sm:w-auto`}
+          className={`text-base sm:text-lg px-5 py-4 sm:px-6 sm:py-6 text-white hover:text-white bg-blue-600 hover:bg-blue-800 w-full sm:w-auto`}
         >
           <a href="#contact">Contact</a>
         </Button>

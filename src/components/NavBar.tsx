@@ -46,16 +46,16 @@ const NavBar = () => {
       <div className="hidden md:flex gap-8 items-center">
         {/* <a href='/resume.pdf' target="_blank" className="text-slate-800 hover:text-blue-600 transition-colors">Resume</a> */}
         <a
-          href="#projects"
-          className="text-slate-800 hover:text-blue-600 transition-colors"
-        >
-          Projects
-        </a>
-        <a
           href="#about"
           className="text-slate-800 hover:text-blue-600 transition-colors"
         >
           About
+        </a>
+        <a
+          href="#projects"
+          className="text-slate-800 hover:text-blue-600 transition-colors"
+        >
+          Projects
         </a>
         <a
           href="#contact"
@@ -71,17 +71,17 @@ const NavBar = () => {
             {/* <a onClick={() => setMenuOpen(false)} href='/resume.pdf' target="_blank" className="py-2 text-slate-800 hover:text-blue-600 transition-colors">Resume</a> */}
             <a
               onClick={() => setMenuOpen(false)}
-              href="#projects"
-              className="py-2 text-slate-800 hover:text-blue-600 transition-colors"
-            >
-              Projects
-            </a>
-            <a
-              onClick={() => setMenuOpen(false)}
               href="#about"
               className="py-2 text-slate-800 hover:text-blue-600 transition-colors"
             >
               About
+            </a>
+            <a
+              onClick={() => setMenuOpen(false)}
+              href="#projects"
+              className="py-2 text-slate-800 hover:text-blue-600 transition-colors"
+            >
+              Projects
             </a>
             <a
               onClick={() => setMenuOpen(false)}

@@ -9,14 +9,15 @@ const Contact = () => {
     ? { hidden: { opacity: 0 }, visible: { opacity: 1 } }
     : { hidden: { opacity: 0, y: 50 }, visible: { opacity: 1, y: 0 } };
 
-  const email = "tiffanyluu555@berkeley.edu";
+  const email = "tiffanyluu555@gmail.com";
 
   return (
     <section
       id="contact"
       className="relative min-h-screen flex flex-col justify-center items-center px-4 sm:px-6 md:px-8 overflow-hidden"
       style={{
-        background: "radial-gradient(circle at top left, #e2e8f0 0%, #ffffff 30%)",
+        background:
+          "radial-gradient(circle at top left, #e2e8f0 0%, #ffffff 30%)",
       }}
     >
       <motion.h2
@@ -36,7 +37,9 @@ const Contact = () => {
         viewport={{ once: true }}
         className="text-lg sm:text-xl md:text-2xl text-slate-700 mt-4 md:mt-6 mb-8 md:mb-12 text-center px-1"
       >
-        I'm always happy to connect!<br />Feel free to reach out ~
+        I'm always happy to connect!
+        <br />
+        Feel free to reach out ~
       </motion.p>
 
       <motion.div
@@ -48,7 +51,7 @@ const Contact = () => {
       >
         {[
           {
-            href: `mailto:${email}?subject=Hello%20Tiffany&body=Hi%20Tiffany%2C%0D%0A%0D%0A` ,
+            href: `mailto:${email}?subject=Hello%20Tiffany&body=Hi%20Tiffany%2C%0D%0A%0D%0A`,
             label: "Email",
             icon: <MdEmail size={20} />,
             style: "bg-red-500 hover:bg-red-600 text-white",
@@ -66,11 +69,11 @@ const Contact = () => {
             style: "bg-[#0A66C2] hover:bg-[#084B8A] text-white",
           },
         ].map((btn) => (
-          <motion.div
-            key={btn.label}
-            variants={itemVariants}
-          >
-            <Button asChild className={`text-base sm:text-lg flex items-center gap-2 px-4 py-3 sm:px-5 sm:py-4 transition-transform hover:scale-105 w-full sm:w-auto ${btn.style}`}>
+          <motion.div key={btn.label} variants={itemVariants}>
+            <Button
+              asChild
+              className={`text-base sm:text-lg flex items-center gap-2 px-4 py-3 sm:px-5 sm:py-4 transition-transform hover:scale-105 w-full sm:w-auto ${btn.style}`}
+            >
               <a href={btn.href} target="_blank" rel="noopener noreferrer">
                 {btn.icon} {btn.label}
               </a>

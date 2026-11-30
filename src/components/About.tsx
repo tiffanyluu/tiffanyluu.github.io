@@ -41,13 +41,7 @@ const About = () => {
       {isMobile ? (
         <div className="max-w-2xl text-base sm:text-lg md:text-xl text-slate-700 space-y-4 md:space-y-5 text-left px-1">
           <p>
-            My journey began with Data Science and Linguistics at UC Berkeley, where I learned that the best solutions come from understanding both technical patterns and human stories.
-          </p>
-          <p>
-            Now, as a Full-Stack Software Engineer at Mazlo, I build features that help nonprofits streamline banking, accounting, and compliance. By simplifying complex workflows, I enable nonprofits to focus on what really matters: their mission.
-          </p>
-          <p>
-            When I step away from the screen, you'll find me in nature with my Belgian Malinois, who's taught me that sometimes the best solutions require taking the long road and never giving up.
+            I'm a software engineer. I went to Berkeley and studied Data Science and Linguistics. The rest of my time belongs to my Belgian Malinois, who is very good at being the center of attention.
           </p>
         </div>
       ) : (
@@ -60,13 +54,7 @@ const About = () => {
           className="max-w-2xl text-base sm:text-lg md:text-xl text-slate-700 space-y-4 md:space-y-5 text-left px-1"
         >
           <p>
-            My journey began with Data Science and Linguistics at UC Berkeley, where I learned that the best solutions come from understanding both technical patterns and human stories.
-          </p>
-          <p>
-            Now, as a Full-Stack Software Engineer at Mazlo, I build features that help nonprofits streamline banking, accounting, and compliance. By simplifying complex workflows, I enable nonprofits to focus on what really matters: their mission.
-          </p>
-          <p>
-            When I step away from the screen, you'll find me in nature with my Belgian Malinois, who's taught me that sometimes the best solutions require taking the long road and never giving up.
+            I'm a software engineer. I went to Berkeley and studied Data Science and Linguistics. The rest of my time belongs to my Belgian Malinois, who is very good at being the center of attention.
           </p>
         </motion.div>
       )}

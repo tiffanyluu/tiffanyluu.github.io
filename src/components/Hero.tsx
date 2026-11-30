@@ -9,26 +9,32 @@ const Hero = () => {
 
   useEffect(() => {
     const checkMobile = () => {
-      setIsMobile(window.innerWidth <= 768 || /Android|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent));
+      setIsMobile(
+        window.innerWidth <= 768 ||
+          /Android|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(
+            navigator.userAgent,
+          ),
+      );
     };
     checkMobile();
-    window.addEventListener('resize', checkMobile);
-    return () => window.removeEventListener('resize', checkMobile);
+    window.addEventListener("resize", checkMobile);
+    return () => window.removeEventListener("resize", checkMobile);
   }, []);
-  const fadeUp = prefersReducedMotion || isMobile
-    ? { hidden: { opacity: 1 }, visible: { opacity: 1 } }
-    : { hidden: { opacity: 0, y: 50 }, visible: { opacity: 1, y: 0 } };
+  const fadeUp =
+    prefersReducedMotion || isMobile
+      ? { hidden: { opacity: 1 }, visible: { opacity: 1 } }
+      : { hidden: { opacity: 0, y: 50 }, visible: { opacity: 1, y: 0 } };
 
   return (
     <section className="relative min-h-screen flex flex-col justify-center items-center text-center px-4 sm:px-6 md:px-8 overflow-hidden bg-white">
       <div
-        className={`absolute -top-32 -left-32 w-96 h-96 bg-purple-500 rounded-full mix-blend-multiply filter blur-3xl ${isMobile ? 'opacity-10' : 'opacity-20'}`}
+        className={`absolute -top-32 -left-32 w-96 h-96 bg-purple-500 rounded-full mix-blend-multiply filter blur-3xl ${isMobile ? "opacity-10" : "opacity-20"}`}
       />
       <div
-        className={`absolute -bottom-32 -right-32 w-96 h-96 bg-blue-500 rounded-full mix-blend-multiply filter blur-3xl ${isMobile ? 'opacity-10' : 'opacity-20'}`}
+        className={`absolute -bottom-32 -right-32 w-96 h-96 bg-blue-500 rounded-full mix-blend-multiply filter blur-3xl ${isMobile ? "opacity-10" : "opacity-20"}`}
       />
       <div
-        className={`absolute -top-16 -right-48 w-72 h-72 bg-cyan-500 rounded-full mix-blend-multiply filter blur-2xl ${isMobile ? 'opacity-15' : 'opacity-25'}`}
+        className={`absolute -top-16 -right-48 w-72 h-72 bg-cyan-500 rounded-full mix-blend-multiply filter blur-2xl ${isMobile ? "opacity-15" : "opacity-25"}`}
       />
 
       <motion.h1
@@ -50,8 +56,9 @@ const Hero = () => {
         viewport={{ once: true }}
         transition={{ duration: isMobile ? 0 : 0.8, delay: isMobile ? 0 : 0.2 }}
       >
-        <h2 className="text-2xl sm:text-3xl text-slate-700">Full-Stack Software Engineer</h2>
-        <p className="text-base sm:text-lg text-muted-foreground pt-2">UC Berkeley Data Science Graduate</p>
+        <h2 className="text-2xl sm:text-3xl text-slate-700">
+          Software Engineer
+        </h2>
       </motion.div>
 
       <motion.div
@@ -67,7 +74,11 @@ const Hero = () => {
             <HiDownload size={20} /> Resume
           </a>
         </Button> */}
-        <Button asChild variant="outline" className={`text-base sm:text-lg px-5 py-4 sm:px-6 sm:py-6 text-white bg-blue-600 hover:bg-blue-700 w-full sm:w-auto`}>
+        <Button
+          asChild
+          variant="outline"
+          className={`text-base sm:text-lg px-5 py-4 sm:px-6 sm:py-6 text-white bg-blue-600 hover:bg-blue-700 w-full sm:w-auto`}
+        >
           <a href="#contact">Contact</a>
         </Button>
       </motion.div>
